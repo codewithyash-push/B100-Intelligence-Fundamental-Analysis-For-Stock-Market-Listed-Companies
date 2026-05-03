@@ -1,0 +1,22 @@
+sector_id,sector_name,sector_code,description
+1,Auto,AUTO,Automobile manufacturers and vehicle-focused companies.
+2,Aviation,AVIATION,Airline and aviation operators.
+3,Banking,BANKING,Commercial banks offering retail and corporate banking services.
+4,Cement,CEMENT,Cement and building-material producers.
+5,Consumer Goods,CG,"Consumer staples, packaged foods, beverages, and lifestyle brands."
+6,Energy,ENERGY,"Oil, gas, coal, and integrated energy businesses."
+7,Healthcare,HEALTHCA,"Hospitals, pharmaceutical, and life-sciences companies."
+8,Holding Company,HC,Investment-led holding companies and diversified conglomerates.
+9,IT,IT,"Software, IT services, and digital technology firms."
+10,Industrials,INDUSTRI,"Engineering, capital goods, electrical equipment, and defense manufacturers."
+11,Insurance,INSURANC,Life and general insurance providers.
+12,Internet,INTERNET,Digital consumer platforms and internet-native businesses.
+13,Materials,MATERIAL,"Metals, mining, specialty chemicals, and diversified materials players."
+14,NBFC,NBFC,Non-banking financial companies and specialized lenders.
+15,Paint,PAINT,Paints and coatings manufacturers.
+16,Ports & Logistics,PL,Port operators and logistics infrastructure companies.
+17,Power,POWER,"Power generation, transmission, and utility businesses."
+18,Realty,REALTY,Residential and commercial real-estate developers.
+19,Retail,RETAIL,Retail chains and consumer commerce businesses.
+20,Telecom,TELECOM,Telecom operators and communication-service providers.
+21,Travel & Railways,TR,"Travel, ticketing, and rail-linked service providers."

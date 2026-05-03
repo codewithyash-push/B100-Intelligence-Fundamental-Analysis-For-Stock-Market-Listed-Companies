@@ -1,0 +1,27 @@
+insight_id,symbol,is_pro,category,text,source,confidence,generated_at
+f999ae934a0810f98b9d1b96cf685b36,HDFCBANK,True,general,Company is expected to give good quarter,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+6edcfb15e6bee1d26e3b8b73163d2f9e,HDFCBANK,False,general,Stock is trading at 2.76 times its book value,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+33659b950f9352ff508a67c4478df689,HDFCBANK,True,general,Company has delivered good profit growth of 23.4% CAGR over last 5 years,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+5a29d7187a72f40afb443210982e5a89,HDFCBANK,False,general,Company has low interest coverage ratio.,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+e79404b6ec3dc380fd11def808853fc7,HDFCBANK,True,general,Company has been maintaining a healthy dividend payout of 22.9%,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+8e33c3b2fda30cdee25a93b7487f4c7e,HDFCBANK,False,general,"Contingent liabilities of Rs.24,09,821 Cr.",MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+6d772b6af664567f49e68aa0f4e0be46,HDFCBANK,True,general,Company's median sales growth is 16.4% of last 10 years,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+959c0c54cb5d734caa7db24c71c18057,HDFCBANK,False,general,"Earnings include an other income of Rs.1,55,870 Cr.",MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+03f26503a820ae216e9cae720fda0bd8,SBILIFE,True,general,Company is almost debt free.,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+32126bd38c0c301a6beb972937a8363a,SBILIFE,False,general,Stock is trading at 9.11 times its book value,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+4fa9d5ff0bdbbc9efba0bd8a7516a050,SBILIFE,True,general,Company is expected to give good quarter,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+eefb6e60416ca4fe6364705ed11a5f4b,SBILIFE,False,general,Tax rate seems low,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+0f21b0ed297e69934885476567aa03d8,SBILIFE,False,general,Company has a low return on equity of 12.9% over last 3 years.,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+5b8db229743eb46fe38b5e04f885a818,SBILIFE,False,general,"Earnings include an other income of Rs.1,657 Cr.",MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+6cbdabf745a16034aba5e08dcca0a1f6,SBILIFE,False,general,Dividend payout has been low at 14.0% of profits over last 3 years,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+75861dfb3c7594be0281c93b703b09ba,INFY,True,general,Company has a good return on equity (ROE) track record: 3 Years ROE 30.9%,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+21d8537a4d1d73f0ec6987feff822eae,INFY,False,general,Stock is trading at 9.03 times its book value,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+b3bc0f024d100c8d84a655943e4468e8,INFY,True,general,Company has been maintaining a healthy dividend payout of 63.3%,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+0a6c12fa8b2ca7edd70f8ff4f241d864,INFY,False,general,Promoter holding is low: 14.4%,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+4abdf0a28f5234ea2da700f035e5993f,WIPRO,False,general,The company has delivered a poor sales growth of 8.75% over past five years.,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+60392496ffcbb60e3c0b5011f2c39649,WIPRO,False,general,Dividend payout has been low at 12.2% of profits over last 3 years,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+4cdc361762e8a9d76a35c7901d738f67,TCS,True,general,Company is almost debt free.,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+5f098b9de757d6054f912cf01f2a3575,TCS,False,general,Stock is trading at 15.2 times its book value,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+194d6f971eb037810074f77f4f0ed6ad,TCS,True,general,Company has a good return on equity (ROE) track record: 3 Years ROE 47.4%,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+8a59026059c60518467ee3dd45319bb0,TCS,False,general,The company has delivered a poor sales growth of 10.5% over past five years.,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00
+942495ea8b645f1dc2823ecfcde8a648,TCS,True,general,Company has been maintaining a healthy dividend payout of 66.2%,MANUAL,1.0,2026-04-21 17:57:51.002337+00:00

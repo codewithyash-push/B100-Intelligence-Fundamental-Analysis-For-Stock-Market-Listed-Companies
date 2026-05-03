@@ -1,0 +1,16 @@
+{
+  "name": "nifty100-financial-intelligence",
+  "version": "1.0.0",
+  "description": "Interactive dashboard for Nifty 100 financial intelligence datasets.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nifty100",
+    "finance",
+    "dashboard",
+    "csv"
+  ],
+  "license": "MIT"
+}

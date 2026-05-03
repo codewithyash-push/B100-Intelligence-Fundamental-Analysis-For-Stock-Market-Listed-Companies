@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nifty 100 Financial Intelligence</title>
+    <link rel="stylesheet" href="/public/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Nifty 100 Financial Intelligence</h1>
+        <p>Company health, sector exposure, profitability, growth, and cash-flow signals.</p>
+      </div>
+      <div class="controls">
+        <input id="search" placeholder="Search company or symbol" />
+        <select id="sectorFilter"><option value="">All sectors</option></select>
+        <select id="healthFilter"><option value="">All health labels</option></select>
+      </div>
+    </header>
+
+    <main>
+      <section class="metrics">
+        <article><span>Companies</span><strong id="companyCount">-</strong></article>
+        <article><span>Avg Score</span><strong id="avgScore">-</strong></article>
+        <article><span>Best Sector</span><strong id="bestSector">-</strong></article>
+        <article><span>Weak Rated</span><strong id="weakCount">-</strong></article>
+      </section>
+
+      <section class="split">
+        <article class="panel">
+          <div class="panelHead">
+            <h2>Top Companies</h2>
+            <span id="resultCount">-</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol</th>
+                <th>Company</th>
+                <th>Sector</th>
+                <th>Score</th>
+                <th>Health</th>
+                <th>ROE</th>
+              </tr>
+            </thead>
+            <tbody id="companyRows"></tbody>
+          </table>
+        </article>
+
+        <aside class="panel">
+          <h2 id="detailTitle">Company Detail</h2>
+          <div id="detail" class="detail muted">Select a row to inspect a company.</div>
+        </aside>
+      </section>
+
+      <section class="split">
+        <article class="panel">
+          <h2>Sector Scoreboard</h2>
+          <div id="sectorBars" class="bars"></div>
+        </article>
+        <article class="panel">
+          <h2>Health Mix</h2>
+          <div id="healthBars" class="bars"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="/public/script.js"></script>
+  </body>
+</html>

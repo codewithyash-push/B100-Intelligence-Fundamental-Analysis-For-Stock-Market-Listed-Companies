@@ -41,11 +41,45 @@ Cleaned datasets live in `data/clean`:
 
 Raw source CSVs live in `data/raw`.
 
+## ETL
+
+Install the Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Extract from a MariaDB/MySQL dump:
+
+```bash
+python etl/01_extract_from_mysql.py path/to/scriptticker.sql
+```
+
+Or extract from the downloaded Excel exports folder:
+
+```bash
+python etl/01_extract_from_mysql.py "C:\Users\KIIT\Downloads"
+```
+
+Regenerate the clean star-schema CSVs:
+
+```bash
+python etl/02_clean_and_transform.py
+```
+
+Load PostgreSQL with idempotent upserts:
+
+```bash
+set DATABASE_URL=postgresql+psycopg2://postgres:postgres@localhost:5432/nifty100
+python etl/03_load_to_warehouse.py
+```
+
 ## Project Structure
 
 ```text
 public/       Dashboard UI
 data/raw/     Original CSV exports
 data/clean/   Clean analytical CSV tables
+etl/          Extract, transform, and warehouse-load pipelines
 server.js     Small static file server
 ```

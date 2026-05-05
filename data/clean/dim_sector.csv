@@ -1,22 +1,22 @@
 sector_id,sector_name,sector_code,description
-1,Auto,AUTO,Automobile manufacturers and vehicle-focused companies.
-2,Aviation,AVIATION,Airline and aviation operators.
-3,Banking,BANKING,Commercial banks offering retail and corporate banking services.
-4,Cement,CEMENT,Cement and building-material producers.
-5,Consumer Goods,CG,"Consumer staples, packaged foods, beverages, and lifestyle brands."
-6,Energy,ENERGY,"Oil, gas, coal, and integrated energy businesses."
-7,Healthcare,HEALTHCA,"Hospitals, pharmaceutical, and life-sciences companies."
-8,Holding Company,HC,Investment-led holding companies and diversified conglomerates.
-9,IT,IT,"Software, IT services, and digital technology firms."
-10,Industrials,INDUSTRI,"Engineering, capital goods, electrical equipment, and defense manufacturers."
-11,Insurance,INSURANC,Life and general insurance providers.
-12,Internet,INTERNET,Digital consumer platforms and internet-native businesses.
-13,Materials,MATERIAL,"Metals, mining, specialty chemicals, and diversified materials players."
-14,NBFC,NBFC,Non-banking financial companies and specialized lenders.
-15,Paint,PAINT,Paints and coatings manufacturers.
-16,Ports & Logistics,PL,Port operators and logistics infrastructure companies.
-17,Power,POWER,"Power generation, transmission, and utility businesses."
-18,Realty,REALTY,Residential and commercial real-estate developers.
-19,Retail,RETAIL,Retail chains and consumer commerce businesses.
-20,Telecom,TELECOM,Telecom operators and communication-service providers.
-21,Travel & Railways,TR,"Travel, ticketing, and rail-linked service providers."
+1,Auto,A,Automobile and auto component companies.
+2,Aviation,A,Airline and aviation services companies.
+3,Banking,B,Public and private sector banks.
+4,Cement,C,Cement and building material producers.
+5,Consumer Goods,CG,"FMCG, food, beverages, and household product companies."
+6,Energy,E,"Oil, gas, coal, and integrated energy businesses."
+7,Healthcare,H,"Pharmaceutical, hospital, and healthcare companies."
+8,Holding Company,HC,Investment holding and diversified conglomerate entities.
+9,IT,I,Information technology services companies.
+10,Industrials,I,"Capital goods, defense, engineering, and industrial technology companies."
+11,Insurance,I,Life and general insurance companies.
+12,Internet,I,Consumer internet and digital platform companies.
+13,Materials,M,"Steel, metals, chemicals, and diversified material companies."
+14,NBFC,N,Non-bank finance companies and lending institutions.
+15,Paint,P,Paints and decorative coatings companies.
+16,Ports & Logistics,PL,"Ports, logistics, and transport infrastructure companies."
+17,Power,P,"Power generation, transmission, and utilities companies."
+18,Realty,R,Real estate development companies.
+19,Retail,R,Retail chains and consumer commerce companies.
+20,Telecom,T,Telecommunication services companies.
+21,Travel & Railways,TR,Railway-linked travel and ticketing services.

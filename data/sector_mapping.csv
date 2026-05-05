@@ -1,0 +1,101 @@
+symbol,sector_name,sub_sector
+ABB,Healthcare,Pharmaceuticals
+ADANIENSOL,Power,Power Transmission
+ADANIENT,Holding Company,Diversified Conglomerate
+ADANIGREEN,Power,Renewable Energy
+ADANIPORTS,Ports & Logistics,Ports
+ADANIPOWER,Power,Thermal Power
+AMBUJACEM,Cement,Cement
+APOLLOHOSP,Healthcare,Hospitals
+ASIANPAINT,Paint,Decorative Paints
+ATGL,Energy,City Gas Distribution
+AXISBANK,Banking,Private Sector Bank
+BAJAJ-AUTO,Auto,Two-Wheelers
+BAJAJFINSV,NBFC,Diversified Financial Services
+BAJAJHLDNG,Holding Company,Investments
+BAJFINANCE,NBFC,Consumer Finance
+BANKBARODA,Banking,Public Sector Bank
+BEL,Industrials,Defense Electronics
+BHARTIARTL,Telecom,Telecom Services
+BHEL,Industrials,Heavy Electrical Equipment
+BOSCHLTD,Auto,Auto Components
+BPCL,Energy,Oil Marketing
+BRITANNIA,Consumer Goods,Packaged Foods
+CANBK,Banking,Public Sector Bank
+CHOLAFIN,NBFC,Vehicle and SME Finance
+CIPLA,Healthcare,Pharmaceuticals
+COALINDIA,Energy,Coal Mining
+DABUR,Consumer Goods,FMCG
+DIVISLAB,Healthcare,Pharmaceuticals
+DLF,Realty,Real Estate Development
+DMART,Retail,Grocery Retail
+DRREDDY,Healthcare,Pharmaceuticals
+EICHERMOT,Auto,Commercial Vehicles and Motorcycles
+GAIL,Energy,Gas Transmission
+GODREJCP,Consumer Goods,FMCG
+GRASIM,Materials,Diversified Materials
+HAL,Industrials,Aerospace and Defense
+HAVELLS,Industrials,Electrical Equipment
+HCLTECH,IT,IT Services
+HDFCBANK,Banking,Private Sector Bank
+HDFCLIFE,Insurance,Life Insurance
+HEROMOTOCO,Auto,Two-Wheelers
+HINDALCO,Materials,Non-Ferrous Metals
+HINDUNILVR,Consumer Goods,FMCG
+ICICIBANK,Banking,Private Sector Bank
+ICICIGI,Insurance,General Insurance
+ICICIPRULI,Insurance,Life Insurance
+INDIGO,Aviation,Airlines
+INDUSINDBK,Banking,Private Sector Bank
+INFY,IT,IT Services
+IOC,Energy,Oil Marketing
+IRCTC,Travel & Railways,Travel Services
+IRFC,NBFC,Infrastructure Finance
+ITC,Consumer Goods,Diversified FMCG
+JINDALSTEL,Materials,Steel
+JIOFIN,NBFC,Diversified Financial Services
+JSWENERGY,Power,Power Generation
+JSWSTEEL,Materials,Steel
+KOTAKBANK,Banking,Private Sector Bank
+LICI,Insurance,Life Insurance
+LODHA,Realty,Real Estate Development
+LT,Industrials,Engineering and Construction
+LTIM,IT,IT Services
+M&M,Auto,Passenger and Utility Vehicles
+MARUTI,Auto,Passenger Vehicles
+MOTHERSON,Auto,Auto Components
+NAUKRI,Internet,Online Classifieds
+NESTLEIND,Consumer Goods,Packaged Foods
+NHPC,Power,Hydroelectric Power
+NTPC,Power,Power Generation
+ONGC,Energy,Upstream Oil and Gas
+PFC,NBFC,Power Finance
+PIDILITIND,Materials,Specialty Chemicals
+PNB,Banking,Public Sector Bank
+POWERGRID,Power,Power Transmission
+RECLTD,NBFC,Power Finance
+RELIANCE,Energy,Integrated Energy
+SBILIFE,Insurance,Life Insurance
+SBIN,Banking,Public Sector Bank
+SHREECEM,Cement,Cement
+SHRIRAMFIN,NBFC,Retail Lending
+SIEMENS,Industrials,Industrial Technology
+SUNPHARMA,Healthcare,Pharmaceuticals
+TATACONSUM,Consumer Goods,Packaged Foods and Beverages
+TATAMOTORS,Auto,Passenger and Commercial Vehicles
+TATAPOWER,Power,Integrated Power Utilities
+TATASTEEL,Materials,Steel
+TCS,IT,IT Services
+TECHM,IT,IT Services
+TITAN,Retail,Jewellery and Wearables
+TORNTPHARM,Healthcare,Pharmaceuticals
+TRENT,Retail,Fashion Retail
+TVSMOTOR,Auto,Two-Wheelers
+ULTRACEMCO,Cement,Cement
+UNIONBANK,Banking,Public Sector Bank
+UNITDSPR,Consumer Goods,Alcoholic Beverages
+VBL,Consumer Goods,Beverages
+VEDL,Materials,Diversified Metals and Mining
+WIPRO,IT,IT Services
+ZOMATO,Internet,Food Delivery and Quick Commerce
+ZYDUSLIFE,Healthcare,Pharmaceuticals

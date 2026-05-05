@@ -9,52 +9,72 @@
   <body>
     <header class="topbar">
       <div>
+        <span class="eyebrow">Fundamental Analysis Dashboard</span>
         <h1>Nifty 100 Financial Intelligence</h1>
-        <p>Company health, sector exposure, profitability, growth, and cash-flow signals.</p>
+        <p>Company health, sector exposure, profitability, leverage, cash conversion, and annual report intelligence.</p>
       </div>
-      <div class="controls">
+      <div class="controls" aria-label="Dashboard filters">
         <input id="search" placeholder="Search company or symbol" />
         <select id="sectorFilter"><option value="">All sectors</option></select>
         <select id="healthFilter"><option value="">All health labels</option></select>
+        <select id="sortBy">
+          <option value="overall_score">Sort by score</option>
+          <option value="net_profit">Sort by profit</option>
+          <option value="sales">Sort by sales</option>
+          <option value="net_profit_margin_pct">Sort by margin</option>
+          <option value="debt_to_equity">Sort by debt/equity</option>
+        </select>
       </div>
     </header>
 
     <main>
       <section class="metrics">
-        <article><span>Companies</span><strong id="companyCount">-</strong></article>
-        <article><span>Avg Score</span><strong id="avgScore">-</strong></article>
-        <article><span>Best Sector</span><strong id="bestSector">-</strong></article>
-        <article><span>Weak Rated</span><strong id="weakCount">-</strong></article>
+        <article><span>Companies</span><strong id="companyCount">-</strong><small>in current filter</small></article>
+        <article><span>Average Score</span><strong id="avgScore">-</strong><small>ML health model</small></article>
+        <article><span>Total Sales</span><strong id="totalSales">-</strong><small>latest fiscal period</small></article>
+        <article><span>Median Debt/Equity</span><strong id="medianDebt">-</strong><small>balance-sheet risk</small></article>
+        <article><span>Best Sector</span><strong id="bestSector">-</strong><small>by average score</small></article>
       </section>
 
-      <section class="split">
-        <article class="panel">
+      <section class="workspace">
+        <article class="panel leaderboard">
           <div class="panelHead">
-            <h2>Top Companies</h2>
-            <span id="resultCount">-</span>
+            <div>
+              <h2>Company Ranking</h2>
+              <p id="resultCount">-</p>
+            </div>
           </div>
-          <table>
-            <thead>
-              <tr>
-                <th>Symbol</th>
-                <th>Company</th>
-                <th>Sector</th>
-                <th>Score</th>
-                <th>Health</th>
-                <th>ROE</th>
-              </tr>
-            </thead>
-            <tbody id="companyRows"></tbody>
-          </table>
+          <div class="tableWrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Symbol</th>
+                  <th>Company</th>
+                  <th>Sector</th>
+                  <th>Score</th>
+                  <th>Health</th>
+                  <th>Sales</th>
+                  <th>Profit</th>
+                  <th>Margin</th>
+                </tr>
+              </thead>
+              <tbody id="companyRows"></tbody>
+            </table>
+          </div>
         </article>
 
-        <aside class="panel">
-          <h2 id="detailTitle">Company Detail</h2>
-          <div id="detail" class="detail muted">Select a row to inspect a company.</div>
+        <aside class="panel detailPanel">
+          <div class="panelHead">
+            <div>
+              <h2 id="detailTitle">Company Detail</h2>
+              <p id="detailSubhead">Select a row to inspect a company.</p>
+            </div>
+          </div>
+          <div id="detail" class="detail muted">Loading financial intelligence...</div>
         </aside>
       </section>
 
-      <section class="split">
+      <section class="analyticsGrid">
         <article class="panel">
           <h2>Sector Scoreboard</h2>
           <div id="sectorBars" class="bars"></div>
@@ -62,6 +82,10 @@
         <article class="panel">
           <h2>Health Mix</h2>
           <div id="healthBars" class="bars"></div>
+        </article>
+        <article class="panel wide">
+          <h2>Selected Company Financial Trend</h2>
+          <div id="trend" class="trend"></div>
         </article>
       </section>
     </main>
